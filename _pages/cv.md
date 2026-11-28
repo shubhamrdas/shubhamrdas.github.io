@@ -21,7 +21,7 @@ Education
 Conferences
 ======
 * [Worldsheet String Theory And String Field Theory](https://www.icts.res.in/program/wstsft), ICTS,November 2026
-  * Poster Presentaion: _From $\phi^{3}$ To Gravity Via Corolla Differential_ and gave a lightning talk on the same work in the conference’s Gong Show session.
+  * Poster Presentaion: _From $`\phi^{3}`$ To Gravity Via Corolla Differential_ and gave a lightning talk on the same work in the conference’s Gong Show session.
 * [Celebrating 100 Years Of Quamtum Mechanics](https://sites.google.com/view/100-years-of-quantum/), IMSc, September 2025
 * [Workshop on Canonical Quantum Gravity](https://www.cmi.ac.in//activities/conferences/canonical-gravity-aug2025/), Chennai Mathematical Institute, August 2025
 * [Introductory School on Conformal Field Theories](https://iacs.res.in/ISCFT/index.html), Indian Association for the Cultivation of Science, Kolkata, August 2025
